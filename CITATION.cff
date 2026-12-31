@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it together with the article."
+title: "Mapping a Historical Epidemic: Socioeconomic Determinants and Water Sources in the 1865 Palma Cholera Outbreak (Spain)"
+type: software
+authors:
+  - family-names: "Pujadas-Mora"
+    given-names: "Joana Maria"
+    email: "jpujadasmo@uoc.edu"
+    affiliation: "Open University of Catalonia; Centre for Demographic Studies, Autonomous University of Barcelona"
+  - family-names: "Lainez-Moreno"
+    given-names: "Dídac"
+    affiliation: "Open University of Catalonia"
+  - family-names: "Salas-Vives"
+    given-names: "Pere"
+    affiliation: "University of the Balearic Islands"
